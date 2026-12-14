@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* PIDEIN palette — Panasonic-style deep blue primary, cool greys, single cyan accent */
+  --pidein-blue: #0041C0;    /* Primary */
+  --pidein-blue-02: #002F6C; /* Secondary deep blue, for gradients */
+  --pidein-blue-03: #001A3D; /* Darkest navy, for dark sections/footer */
+  --pidein-accent: #00B8D4;  /* Attention accent — attention only */
+  --pidein-black: #10151C;   /* Brand black */
+  --pidein-gray-800: #5B6472; /* Cool Gray 800 */
+  --pidein-gray-300: #DCE2E9; /* Cool Gray 300 */
+  --pidein-gray-100: #F3F5F8; /* Cool Gray 100 */
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+  color: var(--pidein-black);
+  letter-spacing: 0;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #0041C020;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0041C060;
+}
+
+/* Mic pulse animation */
+@keyframes mic-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(0, 184, 212, 0.4); }
+  50% { box-shadow: 0 0 0 8px rgba(0, 184, 212, 0); }
+}
+
+.mic-recording {
+  animation: mic-pulse 1s ease-in-out infinite;
+}
